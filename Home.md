@@ -18,5 +18,5 @@ Contact: JAndrewRFarrell@gmail.com
 
 # Papers
 
-#external resources 
+# External resources 
 
