@@ -1,6 +1,6 @@
 ## Mutational Profiling
 
-## _De Novo_ assembly'
+## _De Novo_ assembly
 
 ## Human Trio Analysis
 
