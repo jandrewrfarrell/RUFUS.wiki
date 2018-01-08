@@ -4,3 +4,5 @@
 
 ## Papers that cite RUFUS
 [Analysis of archived residual newborn screening blood spots after whole genome amplification](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4535253/)
+
+[Clinical applications of sequencing take center stage](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2013-14-3-303)
