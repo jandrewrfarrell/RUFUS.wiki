@@ -3,9 +3,9 @@
 RUFUS is used by running different scripts on generator files
 
 ### Generator files:
- a generator file is a one liner script calling samtools to output fastq data
+ A generator file is a one liner script calling samtools to output fastq data
 
- in here is where you specify the path of your bam file and the desired [samtools flags](https://broadinstitute.github.io/picard/explain-flags.html)
+ In the generator file is where you specify the path of your bam file and the desired [samtools flags](https://broadinstitute.github.io/picard/explain-flags.html)
 
 ## Scripts
 
