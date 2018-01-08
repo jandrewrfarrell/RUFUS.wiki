@@ -6,11 +6,11 @@ Lab: [Marth Lab](http://marthlab.org)
 
 Contact: JAndrewRFarrell@gmail.com
 
-### User Manual
+### [User Manual](https://github.com/jandrewrfarrell/RUFUS/wiki/User-Manual)
 
 ### Program structure
 
-### RUFUS methodology
+### [Methodology](https://github.com/jandrewrfarrell/RUFUS/wiki/Methodology)
 
 ### Current applications
 
