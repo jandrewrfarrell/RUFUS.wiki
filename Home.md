@@ -1,3 +1,5 @@
+# NOTE: This wiki is still under heavy heavy development, and will be changing daily until it is more robust and filled out
+
 ## RUFUS: Reference free K-mer based variant caller
 
 Author: JOHN ANDREW REISER FARRELL
