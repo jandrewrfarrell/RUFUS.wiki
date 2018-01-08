@@ -14,6 +14,6 @@ Contact: JAndrewRFarrell@gmail.com
 
 ### Current applications
 
-### [Papers/Literature](https://github.com/jandrewrfarrell/RUFUS/wiki/Papers-Literature/)
+### [Literature](https://github.com/jandrewrfarrell/RUFUS/wiki/Literature/)
 
 ### Future development 
