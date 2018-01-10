@@ -8,3 +8,5 @@ The goal of mutational profiling is to completely sequence the genome of both th
 ## Variation detection in unnamable genomic regions
 
 ## Genetic Analysis of organisms without a reference genome
+
+The most significant limitation of mapping-based mutation detection methods is the requirement of a reference genome. This restricts genomic studies to well-studied model organisms with previously assembled reference genomes. Model organisms are generally chosen, not for their biological significance, but for their ease of use in the lab. This makes it impossible to directly study many important biological processes that are unique to other species, as they lack the basic genetic tools that are required to perform such analyses. RUFUS provides researchers with a way to study these non-model organisms and biological processes.
