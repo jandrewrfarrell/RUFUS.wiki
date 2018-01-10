@@ -1,4 +1,4 @@
-# NOTE: This wiki is still under heavy heavy development, and will be changing daily until it is more complete
+# NOTE: This wiki is still in its earliest stages of development
 
 ## RUFUS: Reference free K-mer based variant caller
 
