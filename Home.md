@@ -2,7 +2,7 @@
 
 ## RUFUS: Reference free K-mer based variant caller
 
-Author: JOHN ANDREW REISER FARRELL
+Author: John Andrew Reiser Farrell
 
 Lab: [Marth Lab](http://marthlab.org)
 
@@ -21,6 +21,8 @@ genome assembly methods. This makes RUFUS particularly useful for
 researchers working on organisms for which there is no reference or a very poor
 reference. Additionally by removing the reference from mutation detection,
 reference bias is eliminated improving detection in 3 ways; Variations that occur in DNA that is either missing from the reference or is unmappable can now be discovered, improved the detection of INDELLs as well as improving the detection of rare variations due to the lack of bias, and a massive improvement in specificity as mapping error has been completely eliminated which contributes the majority of false positive calls in mapping based method.
+
+## Why isn't RUFUS working???
 
 ### [User Manual](https://github.com/jandrewrfarrell/RUFUS/wiki/User-Manual)
 
