@@ -1,6 +1,9 @@
+# Common errors
 RUFUS has dependancies on external libraries and resources.  If Rufus isn't running properly, it is likely that an external resource cannot be located, or was not built properly.
 
-## Common errors
+## Installation errors
+
+## Runtime errors
 
 ### Cannot access human reference
 
