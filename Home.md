@@ -34,4 +34,4 @@ reference bias is eliminated improving detection in 3 ways; Variations that occu
 
 ### [Literature](https://github.com/jandrewrfarrell/RUFUS/wiki/Literature/)
 
-### Future development 
+### [Future Applications](https://github.com/jandrewrfarrell/RUFUS/wiki/Future-Applications)
