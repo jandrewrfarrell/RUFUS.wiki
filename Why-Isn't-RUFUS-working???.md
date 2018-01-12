@@ -1,8 +1,9 @@
 # Common errors
 RUFUS has dependancies on external libraries and resources.  If Rufus isn't running properly, it is likely that an external resource cannot be located, or was not built properly.
 
-## Installation errors
+## Compilation errors
 
+RUFUS requires both c++11 support as well as the GNU compiler.  To ensure RUFUS is compiled correctly, make sure that you are using the gcc compiler, and are using a version thats 4.9.2 or greater to support some gcc compilation flags.
 ## Runtime errors
 
 ### Cannot access human reference
@@ -14,3 +15,7 @@ could not open /uufs/chpc.utah.edu/common/home/u0991464/d1/home/farrelac/RUFUS/b
 ```
 
 To fix this, ensure that there is a human reference file inside the gkno_launcher directory located inside your RUFUS bin.
+
+## Samtools not found
+
+RUFUS requires the use of samtools, and will not directly build Samtools inside of Rufus.  You must be able to run the samtools command from inside your RUFUS directory.
