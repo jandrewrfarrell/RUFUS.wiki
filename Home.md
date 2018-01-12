@@ -2,6 +2,8 @@
 
 ## RUFUS: Reference free K-mer based variant caller
 
+  ![logo](http://resources.richardsw.com/RUFUS-small.png)
+
 Author: John Andrew Reiser Farrell
 
 Lab: [Marth Lab](http://marthlab.org)
