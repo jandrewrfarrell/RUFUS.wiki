@@ -26,7 +26,7 @@ reference bias is eliminated improving detection in 3 ways; Variations that occu
 
 ### [User Manual](https://github.com/jandrewrfarrell/RUFUS/wiki/User-Manual)
 
-### Program structure
+### [Workflow](https:://github.com/jandrewfarrell/RUFUS/wiki/Workflow)
 
 ### [Methodology](https://github.com/jandrewrfarrell/RUFUS/wiki/Methodology)
 
