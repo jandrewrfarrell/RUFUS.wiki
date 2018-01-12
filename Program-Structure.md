@@ -1,0 +1,1 @@
+![RUFUS Workflow](http://resources.richardsw.com/RUFUS-workflow.png)
