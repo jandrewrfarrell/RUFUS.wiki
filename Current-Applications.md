@@ -1,9 +1,9 @@
 ## Mutational Profiling
 The goal of mutational profiling is to completely sequence the genome of both the mutant and the parent, creating a complete catalog of all differences between the two samples.  This has numerous benefits over traditional forward genetic methods of identifying causative mutations. Second generation sequencing is extremely fast, and it can be completed in under one week for almost any organism. This allows detection of mutations far faster than performing labor intensive back crossing and linkage analysis experiments.
 
-## _De Novo_ assembly
-
 ## Human Trio Analysis
+
+One of the most common applications of RUFUS is in trio analysis.  Often times, researchers are looking for a causative mutation to explain disease. Any individual has roughly 3 million SNP's in their genome. Traditional variant calling methods will also produce many false discoveries due to sequencing error or mapping error. Trying to find the causative mutation from this large list is a daunting task. Many of the SNP's in an infected individual will also be seen in the individuals parents.  If a variation event is seen in an unaffected parent and the infected individual, it is likely that the variation is non-causative.  RUFUS is able to detect novel alleles that are only seen in the effected individual. There will be far less variants in the novel alleles, compared to variants found by comparing the affected individual to a reference.  This dramatically reduces the search space of the causative mutation, making causative mutational discoveries far more tractable than reference based variant calling methods.
 
 ## Variation detection in unnamable genomic regions
 
