@@ -16,6 +16,14 @@ could not open /uufs/chpc.utah.edu/common/home/u0991464/d1/home/farrelac/RUFUS/b
 
 To fix this, ensure that there is a human reference file inside the gkno_launcher directory located inside your RUFUS bin.
 
-## Samtools not found
+### Samtools not found
 
 RUFUS requires the use of samtools, and will not directly build Samtools inside of Rufus.  You must be able to run the samtools command from inside your RUFUS directory.
+
+### Empty Jhash files
+
+RUFUS may not run correctly due to empty jhash files. If there was an error with the generator files provided, jellyfish will have a run time of 0:00 seconds.  If you see any output similar to the following:
+
+![](http://resources.richardsw.com/jellyfish_error.png)
+
+then it is likely there was an error in your generator files.  Make sure you are providing the correct path to your fasta/fastq files.
