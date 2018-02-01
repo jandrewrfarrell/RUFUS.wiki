@@ -1,4 +1,5 @@
-Most of the external dependencies of this project are collected from their source, and are built inside of RUFUS.
+Most of the external dependencies of this project are collected from their source, and built inside of RUFUS during RUFUS installation.
+
 It is expected, however, for the user to have Samtools and the GNU compiler already installed and configured on their machine.
 
 Samtools can be downloaded from source [here!](https://github.com/samtools/samtools)
