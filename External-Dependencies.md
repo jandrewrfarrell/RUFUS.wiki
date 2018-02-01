@@ -6,4 +6,4 @@ Samtools can be downloaded from source [here!](https://github.com/samtools/samto
 
 The GNU compiler can be downloaded from source [here!](https://gcc.gnu.org)
 
-Make sure that you install a GCC version of 4.9.2 or higher
+Make sure that you install a GNU version of 4.9.2 or higher
