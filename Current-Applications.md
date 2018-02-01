@@ -16,3 +16,5 @@ completely novel DNA sequences, as well as highly repetitive regions.  RUFUS has
 The most significant limitation of mapping-based mutation detection methods is the requirement of a reference genome. This restricts genomic studies to well-studied model organisms with previously assembled reference genomes. Model organisms are generally chosen, not for their biological significance, but for their ease of use in the lab. This makes it impossible to directly study many important biological processes that are unique to other species, as they lack the basic genetic tools that are required to perform such analyses. RUFUS provides researchers with a way to study these non-model organisms and biological processes.
 
 ## High precision SNV detection
+
+RUFUS is able to produce highly accurate SNV calls, with far lower false discovery rate than traditional mapping methods.  Mapping methods introduce a high false positive discovery rate due to the errors and biases associated with the use of a human reference genome.  When the human reference is eliminated, so are many of the false discoveries associated with mapping errors.
