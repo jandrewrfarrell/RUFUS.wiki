@@ -24,16 +24,17 @@ researchers working on organisms for which there is no reference or a very poor
 reference. Additionally by removing the reference from mutation detection,
 reference bias is eliminated improving detection in 3 ways; Variations that occur in DNA that is either missing from the reference or is unmappable can now be discovered, improved the detection of INDELLs as well as improving the detection of rare variations due to the lack of bias, and a massive improvement in specificity as mapping error has been completely eliminated which contributes the majority of false positive calls in mapping based method.
 
-### [User Manual](https://github.com/jandrewrfarrell/RUFUS/wiki/User-Manual)
-
-### [Workflow](https://github.com/jandrewrfarrell/RUFUS/wiki/Workflow)
-
-### [Methodology](https://github.com/jandrewrfarrell/RUFUS/wiki/Methodology)
 
 ### [Current applications](https://github.com/jandrewrfarrell/RUFUS/wiki/Current-Applications)
 
-### [Literature](https://github.com/jandrewrfarrell/RUFUS/wiki/Literature/)
-
 ### [Future Applications](https://github.com/jandrewrfarrell/RUFUS/wiki/Future-Applications)
 
+### [Literature](https://github.com/jandrewrfarrell/RUFUS/wiki/Literature/)
+
+### [Methodology](https://github.com/jandrewrfarrell/RUFUS/wiki/Methodology)
+
+### [User Manual](https://github.com/jandrewrfarrell/RUFUS/wiki/User-Manual)
+
 ### [Why isn't RUFUS working???](https://github.com/jandrewrfarrell/RUFUS/wiki/Why-Isn't-RUFUS-working%3F%3F%3F)
+
+### [Workflow](https://github.com/jandrewrfarrell/RUFUS/wiki/Workflow)
