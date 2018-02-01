@@ -1,3 +1,4 @@
 ## Genomes with non-standard GC content
+Working with genomes with a non-standard GC content poses a challenge for all sequencing methods, but future developments of RUFUS may provide an answer to this problem.  The current version of RUFUS does not do a good job at predicting k-mer distribution copy numbers in AT rich genomes. In AT rich genomes, it appears that GC content is not consistent across the RUFUS model copy number peak.  This breaks the assumption made in RUFUS.model that copy number peaks are multiples of the single copy peak. If RUFUS were to bin k-mers based on GC content, then each copy number peak distribution could be modeled separately.  This would allow RUFUS to improve the confidence and quality of calls in non-standard GC genomes. 
 
 ## Tumor sample analysis
